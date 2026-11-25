@@ -28,8 +28,6 @@ Use behavior-analytic terms: *reinforcer* (not "reward"), *discriminative stimul
 
 ## Why not write the DSL strings by hand?
 
-(Moved from README.md unchanged.)
-
 - **Every builder method produces parseable DSL.** All 14 atomic schedules (CRF, EXT, FR, VR, RR, FI, VI, RI, FT, VT, RT, DRO, DRL, DRH) and 5 combinators (`Conc`, `Mult`, `Chain`, `Tand`, `Alt`) are checked against contingency-dsl-py in `tests/test_builder_parses.py`.
 - **Parameters are checked before a string is produced.** For example, `rr` requires a probability in (0, 1] and annotations must start with `@`.
 - **Units and spelling follow the grammar.** Time-based schedules get a unit suffix (`s`, `ms`, `min`) and combinators use the canonical names.
