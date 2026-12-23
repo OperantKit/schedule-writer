@@ -35,6 +35,6 @@ Use behavior-analytic terms: *reinforcer* (not "reward"), *discriminative stimul
 
 ## Working on this repository
 
-- Python 3.11+. Create the environment with `python -m venv .venv`, install contingency-dsl-py from GitHub (`.venv/bin/python -m pip install git+https://github.com/OperantKit/contingency-dsl-py`), then `.venv/bin/python -m pip install -e . pytest pytest-cov hypothesis`; run `.venv/bin/pytest`. The `[dev]` extra does not resolve until contingency-dsl-py is released.
+- Python 3.11+. Create the environment with `python -m venv .venv` and `.venv/bin/python -m pip install -e ".[dev]"`; run `.venv/bin/pytest`.
 - `README.md` (English) is canonical; keep `README.ja.md` in sync in the same commit.
 - Every `python` code block in the READMEs is executed in order by `tests/test_readme_examples.py`.

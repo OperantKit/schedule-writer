@@ -14,7 +14,7 @@ Python 3.11 or newer. schedule-writer is not on PyPI yet; install it from GitHub
 
 ```bash
 pip install git+https://github.com/OperantKit/schedule-writer
-pip install git+https://github.com/OperantKit/contingency-dsl-py   # optional: to check the output, as below
+pip install operantkit-contingency-dsl-py   # optional: to check the output, as below
 ```
 
 ## Example
@@ -66,12 +66,11 @@ Guidance for AI coding agents is in [AGENTS.md](AGENTS.md).
 
 ```bash
 python -m venv .venv
-.venv/bin/python -m pip install git+https://github.com/OperantKit/contingency-dsl-py
-.venv/bin/python -m pip install -e . pytest pytest-cov hypothesis
+.venv/bin/python -m pip install -e ".[test]"
 .venv/bin/pytest
 ```
 
-The `[test]` and `[dev]` extras ask for a released contingency-dsl-py that is not on PyPI yet, so install the test tools by name as above. Every `python` block in both READMEs is run by `tests/test_readme_examples.py`.
+Every `python` block in both READMEs is run by `tests/test_readme_examples.py`.
 
 ## License
 

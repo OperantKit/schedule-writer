@@ -14,7 +14,7 @@ Python 3.11 以上。schedule-writer はまだ PyPI に公開されていない�
 
 ```bash
 pip install git+https://github.com/OperantKit/schedule-writer
-pip install git+https://github.com/OperantKit/contingency-dsl-py   # 任意: 下の例のように出力を確かめるとき
+pip install operantkit-contingency-dsl-py   # 任意: 下の例のように出力を確かめるとき
 ```
 
 ## 例
@@ -66,12 +66,11 @@ AI のコーディングエージェント向けの案内は [AGENTS.md](AGENTS.
 
 ```bash
 python -m venv .venv
-.venv/bin/python -m pip install git+https://github.com/OperantKit/contingency-dsl-py
-.venv/bin/python -m pip install -e . pytest pytest-cov hypothesis
+.venv/bin/python -m pip install -e ".[test]"
 .venv/bin/pytest
 ```
 
-`[test]` と `[dev]` の extra は、まだ PyPI に無い公開版の contingency-dsl-py を求めるので、上のようにテストの道具を名前で入れます。両方の README の `python` ブロックはすべて `tests/test_readme_examples.py` が実行します。
+両方の README の `python` ブロックはすべて `tests/test_readme_examples.py` が実行します。
 
 ## ライセンス
 
